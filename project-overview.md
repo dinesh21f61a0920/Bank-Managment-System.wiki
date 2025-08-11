@@ -13,6 +13,3 @@ It supports:
 - Java
 - OOP concepts (Inheritance, Polymorphism, Encapsulation)
 - Collections (ArrayList)
-
-## How to Run
-1. Clone the repository:
